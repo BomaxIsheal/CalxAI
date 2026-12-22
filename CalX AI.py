@@ -21,3 +21,9 @@ elif operation == "-":
 
 print("Answer:", (a + b))
 print(b + a)
+print(a + b)
+
+int("Answer:", (a - b))
+print(a - b)
+
+print("Answer:", (a * b))
