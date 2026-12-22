@@ -9,7 +9,7 @@ print("CalxAI")
 
 a = float(input("enter figure: "))
 
-operation = input("operation:")
+operation = input("operation and show:")
 
 b = float(input("enter figure: "))
 
@@ -20,3 +20,4 @@ elif operation == "-":
 
 
 print("Answer:", (a + b))
+print(b + a)
